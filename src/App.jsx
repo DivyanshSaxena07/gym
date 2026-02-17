@@ -466,7 +466,7 @@ export default function App() {
             <div className="bg-black border border-yellow-500/40 p-6 rounded-2xl shadow-[0_0_25px_rgba(255,200,0,0.35)] space-y-4">
               <div className="flex items-center space-x-3">
                 <Phone className="text-yellow-400 drop-shadow-[0_0_10px_rgba(255,165,0,0.8)]" />
-                <span className="text-gray-300 text-lg">+91 98765 43210</span>
+                <span className="text-gray-300 text-lg">+91 98895 37537</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="text-orange-400 drop-shadow-[0_0_10px_rgba(255,200,0,0.8)]" />
